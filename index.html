@@ -13,6 +13,9 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://sewaambulanssolo.com/">
 
+    <!-- Preload Gambar Utama (LCP Mobile) -->
+    <link rel="preload" as="image" href="banner-1-sewa-ambulans-solo.webp" type="image/webp" fetchpriority="high">
+
     <!-- Favicon -->
     <link rel="icon" type="image/webp" href="favicon.ico">
 
@@ -1604,7 +1607,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="https://sewaambulanssolo.com/" class="logo" aria-label="Goestian Transport - Sewa Ambulans Solo">
-                <img src="logo text-sewa-ambulans-solo.webp" alt="Logo Goestian Transport - Sewa Ambulans Solo" class="logo-img">
+                <img src="logo text-sewa-ambulans-solo.webp" alt="Logo Goestian Transport - Sewa Ambulans Solo" class="logo-img" width="220" height="50" decoding="async">
             </a>
 
             <!-- Desktop Menu -->
@@ -1640,7 +1643,7 @@
     <aside class="mobile-sidebar" id="mobileSidebar" aria-label="Menu Navigasi Mobile">
         <div class="sidebar-header">
             <a href="https://sewaambulanssolo.com/" aria-label="Beranda Goestian Transport">
-                <img src="logo text-sewa-ambulans-solo.webp" alt="Logo Goestian Transport" class="sidebar-logo">
+                <img src="logo text-sewa-ambulans-solo.webp" alt="Logo Goestian Transport" class="sidebar-logo" width="160" height="36" loading="lazy" decoding="async">
             </a>
             <button type="button" class="sidebar-close" onclick="closeSidebar()" aria-label="Tutup Menu">
                 <i class="fa-solid fa-xmark"></i>
@@ -1701,9 +1704,9 @@
             <div class="hero-slider-column">
                 <div class="hero-slider-wrapper" id="heroSlider">
                     <div class="hero-slider-track" id="sliderTrack">
-                        <!-- Slide 1 -->
+                        <!-- Slide 1 (LCP: Prioritas Tinggi) -->
                         <div class="hero-slide">
-                            <img src="banner-1-sewa-ambulans-solo.webp" alt="Ambulans VIP HiAce Goestian Transport Solo">
+                            <img src="banner-1-sewa-ambulans-solo.webp" alt="Ambulans VIP HiAce Goestian Transport Solo" width="800" height="500" fetchpriority="high" decoding="sync">
                             <div class="slide-overlay">
                                 <span class="slide-badge">Advance Medis</span>
                                 <h3>Ambulans VIP (HiAce / Alphard)</h3>
@@ -1711,9 +1714,9 @@
                             </div>
                         </div>
 
-                        <!-- Slide 2 -->
+                        <!-- Slide 2 (Lazy Load) -->
                         <div class="hero-slide">
-                            <img src="ambulance3.jpg" alt="Ambulans Transport Grandmax Goestian Transport Solo">
+                            <img src="ambulance3.jpg" alt="Ambulans Transport Grandmax Goestian Transport Solo" width="800" height="500" loading="lazy" decoding="async">
                             <div class="slide-overlay">
                                 <span class="slide-badge" style="background-color: var(--secondary);">Transport Medis</span>
                                 <h3>Ambulans Transport (APV / Grandmax)</h3>
@@ -1721,9 +1724,9 @@
                             </div>
                         </div>
 
-                        <!-- Slide 3 -->
+                        <!-- Slide 3 (Lazy Load) -->
                         <div class="hero-slide">
-                            <img src="ambulance2.jpg" alt="Ambulans Duka Jenazah Goestian Transport Solo">
+                            <img src="ambulance2.jpg" alt="Ambulans Duka Jenazah Goestian Transport Solo" width="800" height="500" loading="lazy" decoding="async">
                             <div class="slide-overlay">
                                 <span class="slide-badge" style="background-color: var(--accent);">Layanan Duka</span>
                                 <h3>Ambulans Jenazah / Duka</h3>
@@ -1819,7 +1822,7 @@
 
         <div class="fleet-slider">
             <div class="fleet-card">
-                <div class="fleet-img"><img src="ambulance_grandmax.png" alt="Ambulans Grandmax Solo">
+                <div class="fleet-img"><img src="ambulance_grandmax.png" alt="Ambulans Grandmax Solo" width="600" height="330" loading="lazy" decoding="async">
                     <div class="fleet-tag">Tipe Standar</div>
                 </div>
                 <div class="fleet-content">
@@ -1835,7 +1838,7 @@
             </div>
 
             <div class="fleet-card">
-                <div class="fleet-img"><img src="ambulance_hiace.webp" alt="Ambulans HiAce Solo">
+                <div class="fleet-img"><img src="ambulance_hiace.webp" alt="Ambulans HiAce Solo" width="600" height="330" loading="lazy" decoding="async">
                     <div class="fleet-tag" style="background:#dc2626;color:#ffffff;border-color:#dc2626;">Advance Medis</div>
                 </div>
                 <div class="fleet-content">
@@ -1851,7 +1854,7 @@
             </div>
 
             <div class="fleet-card">
-                <div class="fleet-img"><img src="ambulance_duka.webp" alt="Ambulans Duka Solo">
+                <div class="fleet-img"><img src="ambulance_duka.webp" alt="Ambulans Duka Solo" width="600" height="330" loading="lazy" decoding="async">
                     <div class="fleet-tag">Luar Kota</div>
                 </div>
                 <div class="fleet-content">
