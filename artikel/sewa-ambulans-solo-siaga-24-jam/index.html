@@ -29,7 +29,7 @@
     <meta property="og:image:secure_url" content="https://sewaambulanssolo.com/gambar-artikel-sewa-ambulans-solo.webp">
     <meta property="og:image:type" content="image/webp">
     <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:height" content="900">
     <meta property="article:published_time" content="2026-12-21T08:00:00+07:00">
     <meta property="article:author" content="Goestian Transport">
 
@@ -290,15 +290,15 @@
         .sidebar-social { display: flex; justify-content: center; gap: 12px; margin-top: 8px; }
 
         /* ==========================================
-           LAYOUT ARTIKEL & SIDEBAR
+           LAYOUT ARTIKEL & SIDEBAR (MOBILE LEBIH LEBAR)
            ========================================== */
         .article-wrapper {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 20px 16px 50px 16px;
+            padding: 14px 8px 50px 8px;
             display: grid;
             grid-template-columns: 1fr;
-            gap: 28px;
+            gap: 24px;
         }
 
         .article-main {
@@ -310,7 +310,7 @@
         }
 
         .article-breadcrumb {
-            padding: 16px 20px 0 20px;
+            padding: 14px 14px 0 14px;
             font-size: 0.78rem;
             color: var(--gray-500);
             display: flex;
@@ -323,7 +323,7 @@
         .article-breadcrumb i { font-size: 0.62rem; color: var(--gold); }
 
         .article-header {
-            padding: 16px 20px 20px 20px;
+            padding: 14px 14px 18px 14px;
         }
         .article-badge {
             display: inline-block;
@@ -355,9 +355,10 @@
         .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
         .article-meta i { color: var(--gold); }
 
+        /* GAMBAR ARTIKEL RASIO 4:3 */
         .article-hero-img {
             width: 100%;
-            aspect-ratio: 16 / 9;
+            aspect-ratio: 4 / 3;
             background-color: var(--navy);
             overflow: hidden;
         }
@@ -370,7 +371,7 @@
 
         /* KONTEN ARTIKEL */
         .article-content {
-            padding: 24px 20px 28px 20px;
+            padding: 20px 14px 24px 14px;
             font-size: 0.96rem;
             color: var(--gray-700);
         }
@@ -496,7 +497,7 @@
 
         /* TOMBOL SHARE MEDIA SOSIAL */
         .share-box {
-            padding: 18px 20px 24px 20px;
+            padding: 16px 14px 22px 14px;
             border-top: 1px solid var(--gray-100);
             background-color: var(--gray-50);
         }
@@ -567,7 +568,11 @@
             align-items: center;
             transition: var(--transition);
         }
-        .related-item:hover .related-title { color: var(--gold); }
+        .related-item.related-disabled {
+            cursor: default;
+            opacity: 0.85;
+        }
+        .related-item:not(.related-disabled):hover .related-title { color: var(--gold); }
         .related-item img {
             width: 72px;
             height: 54px;
@@ -811,7 +816,6 @@
                 <div class="article-meta">
                     <span><i class="fa-regular fa-calendar"></i> 21 Desember 2026</span>
                     <span><i class="fa-regular fa-user"></i> Goestian Transport</span>
-                    <span><i class="fa-regular fa-clock"></i> 4 menit baca</span>
                 </div>
             </header>
 
@@ -935,15 +939,15 @@
             <div class="sidebar-card">
                 <h3>Artikel Lainnya</h3>
                 <div class="related-list">
-                    <a href="https://sewaambulanssolo.com/artikel/#" class="related-item">
+                    <a href="#" onclick="return false;" rel="nofollow" class="related-item related-disabled" aria-disabled="true">
                         <img src="../../ambulance3.jpg" alt="Perbedaan Ambulans Transport dan Darurat">
                         <span class="related-title">Perbedaan Ambulans Transport Pasien &amp; Gawat Darurat</span>
                     </a>
-                    <a href="https://sewaambulanssolo.com/artikel/#" class="related-item">
+                    <a href="#" onclick="return false;" rel="nofollow" class="related-item related-disabled" aria-disabled="true">
                         <img src="../../ambulance2.jpg" alt="Persiapan Ambulans Jenazah">
                         <span class="related-title">Persiapan Dokumen &amp; Prosedur Ambulans Jenazah Luar Kota</span>
                     </a>
-                    <a href="https://sewaambulanssolo.com/artikel/#" class="related-item">
+                    <a href="#" onclick="return false;" rel="nofollow" class="related-item related-disabled" aria-disabled="true">
                         <img src="../../ambulance_hiace.webp" alt="Ambulans Sukoharjo">
                         <span class="related-title">Jangkauan Layanan Ambulans 24 Jam di Sukoharjo &amp; Soloraya</span>
                     </a>
