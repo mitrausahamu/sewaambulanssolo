@@ -557,8 +557,8 @@
             left: 0;
             right: 0;
             bottom: 0;
-            top: auto; /* Lapisan tidak menutupi bagian atas gambar */
-            padding: 36px 18px 16px 18px;
+            top: auto;
+            padding: 16px 18px;
             display: flex;
             flex-direction: column;
             justify-content: flex-end;
@@ -566,10 +566,26 @@
             text-align: left;
             color: var(--white);
             gap: 3px;
-            /* Gradien tipis: navy pekat di kiri-bawah, memudar full transparan ke atas & kanan */
-            background:
-                linear-gradient(to right, rgba(7, 21, 48, 0.90) 0%, rgba(7, 21, 48, 0.65) 45%, rgba(7, 21, 48, 0) 85%),
-                linear-gradient(to top, rgba(7, 21, 48, 0.80) 0%, rgba(7, 21, 48, 0) 100%);
+            background: none;
+            z-index: 2;
+        }
+
+        /* Lapisan navy tipis: hanya di bawah tombol biru & memudar ke kanan */
+        .slide-overlay::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 62%;
+            background: linear-gradient(
+                to right,
+                rgba(7, 21, 48, 0.90) 0%,
+                rgba(7, 21, 48, 0.65) 45%,
+                rgba(7, 21, 48, 0) 80%
+            );
+            z-index: -1;
+            pointer-events: none;
         }
 
         .slide-badge {
@@ -1543,7 +1559,7 @@
             }
 
             .slide-overlay {
-                padding: 46px 28px 24px 28px;
+                padding: 24px 28px;
             }
 
             .slide-overlay h3 {
