@@ -829,7 +829,7 @@
         }
 
         /* ==========================================
-           FLEET SECTION (ARMADA)
+           FLEET SECTION (ARMADA) - RASIO 4:3
            ========================================== */
         .bg-light {
             background-color: var(--white);
@@ -867,7 +867,8 @@
         }
 
         .fleet-img {
-            height: 165px;
+            width: 100%;
+            aspect-ratio: 4 / 3;
             background-color: var(--navy);
             position: relative;
             display: flex;
@@ -1862,7 +1863,8 @@
 
         <div class="fleet-slider">
             <div class="fleet-card">
-                <div class="fleet-img"><img src="varian-ambulance-mpv.webp" alt="Ambulans MPV Solo" width="600" height="330" loading="lazy" decoding="async">
+                <div class="fleet-img">
+                    <img src="varian-ambulance-mpv.webp" alt="Ambulans MPV Solo" width="400" height="300" sizes="(max-width: 639px) 85vw, (max-width: 991px) 45vw, 380px" loading="lazy" decoding="async">
                     <div class="fleet-tag">Tipe Standar</div>
                 </div>
                 <div class="fleet-content">
@@ -1878,7 +1880,8 @@
             </div>
 
             <div class="fleet-card">
-                <div class="fleet-img"><img src="varian-ambulance-vip.webp" alt="Ambulans HiAce Solo" width="600" height="330" loading="lazy" decoding="async">
+                <div class="fleet-img">
+                    <img src="varian-ambulance-vip.webp" alt="Ambulans HiAce Solo" width="400" height="300" sizes="(max-width: 639px) 85vw, (max-width: 991px) 45vw, 380px" loading="lazy" decoding="async">
                     <div class="fleet-tag" style="background:#dc2626;color:#ffffff;border-color:#dc2626;">Advance Medis</div>
                 </div>
                 <div class="fleet-content">
@@ -1894,7 +1897,8 @@
             </div>
 
             <div class="fleet-card">
-                <div class="fleet-img"><img src="varian-ambulance-duka.webp" alt="Ambulans Duka Solo" width="600" height="330" loading="lazy" decoding="async">
+                <div class="fleet-img">
+                    <img src="varian-ambulance-duka.webp" alt="Ambulans Duka Solo" width="400" height="300" sizes="(max-width: 639px) 85vw, (max-width: 991px) 45vw, 380px" loading="lazy" decoding="async">
                     <div class="fleet-tag">Luar Kota</div>
                 </div>
                 <div class="fleet-content">
