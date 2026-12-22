@@ -12,15 +12,23 @@
   <!-- Halaman Daftar Artikel -->
   <url>
     <loc>https://sewaambulanssolo.com/artikel/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Artikel: Sewa Ambulans Solo 24 Jam -->
+  <!-- Artikel 2: Sewa Ambulance Solo 24 Jam (Terbaru) -->
+  <url>
+    <loc>https://sewaambulanssolo.com/artikel/sewa-ambulance-solo-terpercaya/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Artikel 1: Sewa Ambulans Solo Siaga 24 Jam -->
   <url>
     <loc>https://sewaambulanssolo.com/artikel/sewa-ambulans-solo-siaga-24-jam/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
